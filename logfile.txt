@@ -1,0 +1,3 @@
+[1755314349] Performed backup for 'sample (1).txt'
+[1755314491] Performed restore for 'sample (1).txt'
+[1755314581] Deleted 'data (4).txt'
